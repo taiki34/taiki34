@@ -6,21 +6,29 @@ Alongside university, I co-founded [IB Learn](https://iblearn.com), a Spanish-la
 
 ## Selected projects
 
-### Electricity demand forecasting
+### [Switching diffusion of a membrane molecule](https://github.com/taiki34/switching-diffusion-membrane-project)
 
-Forecasted Spain's next-hour electricity demand using hourly energy and weather data, leakage-aware lag and rolling features, chronological validation and 8 model families. The best Random Forest achieved a test RMSE of 534.5 MWh, MAPE of 1.22% and R-squared of 0.986. Compared with 3,627.7 MWh RMSE for a seasonal-naive baseline.
+**Bocconi University · Stochastic Processes and Simulation in Natural Sciences**
 
-[View repository](https://github.com/taiki34/electricity-demand-forecasting)
+Simulated a two-state diffusion process, analysed mobility persistence and used hidden-state filtering to forecast the next displacement.
 
-### Financial stress prediction
+### [Inventory profitability simulator](https://github.com/taiki34/inventory-profitability-simulator)
 
-Placed 12th on the final leaderboard in the Zindi AI4EAC Liquidity Stress Early Warning Challenge, in a field of about 270 participants. Predicted 30-day liquidity stress from six months of mobile-money activity using gradient boosting, out-of-fold validation, feature engineering and probability calibration.
+**Bocconi University · Advanced Python Programming for Economics, Management and Finance**
 
-[Explore the financial-stress prediction study](https://github.com/taiki34/financial-stress-prediction-study)
+Group project comparing inventory replenishment policies under stochastic demand. My contributions focused on configuration, scenario design and policy tuning.
 
-### Climate risk and health prediction
+### [Electricity demand forecasting](https://github.com/taiki34/electricity-demand-forecasting)
 
-Currently developing a grouped-validation approach for predicting climate-sensitive mortality across unseen villages. The code remains private while the Zindi competition is active.
+**Universitat Pompeu Fabra · Applied Machine Learning and Optimisation**
+
+Group project forecasting Spain's hourly electricity demand using lagged features, chronological validation, tree-based models and weighted ensembles.
+
+### [Financial stress prediction](https://github.com/taiki34/financial-stress-prediction-study)
+
+**Independent study · Zindi AI4EAC Liquidity Stress Early Warning Challenge**
+
+Post-competition study of mobile-money liquidity stress prediction, exploring feature engineering, out-of-fold validation and probability calibration using a publicly released solution as a reference.
 
 ## Tools
 
