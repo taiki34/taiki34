@@ -1,6 +1,6 @@
 # Taiki Causton
 
-I am studying a Bachelor's Degree in Economics at Universitat Pompeu Fabra and following its Advanced Quantitative Methods track. I am currently an exchange student at Bocconi University, taking courses in Python programming, stochastic processes, empirical finance and mathematical analysis and also enjoying the great food. My interests are statistical modelling, forecasting and machine learning.
+Economics student at Universitat Pompeu Fabra, specialising in Advanced Quantitative Methods, with an exchange semester at Bocconi University. My interests include statistics, stochastic processes, machine learning and quantitative finance.
 
 Alongside university, I co-founded [IB Learn](https://iblearn.com), a Spanish-language learning platform used by more than 1,000 International Baccalaureate students.
 
